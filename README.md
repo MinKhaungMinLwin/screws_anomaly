@@ -38,7 +38,7 @@ On Linux / MacOS:
 Step 2: Install Dependencies
 ### With the environment activated, install the required libraries:
 ```bash
-"pip install -r requirements.txt"
+python3 -m pip install -r requirement.txt
 ```
 
 
